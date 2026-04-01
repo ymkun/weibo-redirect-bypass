@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <!-- 微博红渐变 -->
+    <linearGradient id="weiboRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b30"/>
+      <stop offset="100%" stop-color="#e6162d"/>
+    </linearGradient>
+    <!-- 箭头渐变 -->
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffe5e5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景圆形 -->
+  <circle cx="64" cy="64" r="60" fill="url(#weiboRed)"/>
+
+  <!-- 顶部曲线（代表被绕过的中间页） -->
+  <path d="M 24 58 Q 40 30, 64 30 Q 88 30, 104 58"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="6"
+        stroke-linecap="round"
+        stroke-opacity="0.5"/>
+
+  <!-- 底部直线（代表直达路径） -->
+  <path d="M 24 78 Q 40 70, 64 70 Q 88 70, 104 78"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <!-- 左侧圆形节点 -->
+  <circle cx="24" cy="68" r="8" fill="#ffffff"/>
+
+  <!-- 右侧圆形节点 -->
+  <circle cx="104" cy="68" r="8" fill="#ffffff"/>
+
+  <!-- 直通箭头（从左到右） -->
+  <path d="M 44 54 L 84 54 L 84 46 L 98 58 L 84 70 L 84 62 L 44 62 Z"
+        fill="url(#arrowGrad)"/>
+
+  <!-- 左侧小三角箭头 -->
+  <path d="M 16 58 L 26 68 L 16 78 L 20 68 Z"
+        fill="#ffffff"
+        fill-opacity="0.7"/>
+</svg>
